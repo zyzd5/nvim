@@ -4,6 +4,7 @@ keymap("n", "<leader>gf", vim.lsp.buf.format, {})
 keymap("v", "<leader>gf", vim.lsp.buf.format, {})
 
 keymap("n", "<F1>", "", { noremap = true, silent = true })
+keymap("n", "<F2>", vim.lsp.buf.rename, { noremap = true, silent = true })
 
 keymap("n", "gG", "G", { noremap = true, silent = true })
 
